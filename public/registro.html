@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <h2>REGÍSTRATE</h2>
+      <form id="registroForm" autocomplete="off">
+        <div class="input-group">
+          <label for="username">Usuario</label>
+          <input type="text" id="username" name="username" required minlength="3" />
+        </div>
+        <div class="input-group">
+          <label for="password">Contraseña</label>
+          <input type="password" id="password" name="password"/>
+        </div>
+        <button type="submit" class="btn-login">Registrarse</button>
+        <div id="message" class="message"></div>
+      </form>
+      <p style="text-align:center;margin-top:10px">
+        <a href="login.html">¿Ya tienes cuenta? Inicia sesión</a>
+      </p>
+    </div>
+  </div>
+  <script src="login.js"></script>
+</body>
+</html>
